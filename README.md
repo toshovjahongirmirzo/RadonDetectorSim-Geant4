@@ -52,7 +52,7 @@ across three seeds) gives an empirical Monte Carlo statistical uncertainty of
 roughly 4-8% on these rates at 1e6 events per configuration.
 
 ## Repository layout
-- source_code/ — Geant4 application (.hh/.cc, main.cc, CMakeLists.txt) and compiled binary
+- source_code/ — Geant4 application (CMakeLists.txt, main.cc, src/, include/)
 - terminal_logs/ — run logs, per-run random seeds, and batch scripts
 - summary_stats/ — final verified per-event statistics, derived directly from raw output
 - figures/ — publication figures (alpha lines, alpha/MIP separation, CR-39 LET distribution)
