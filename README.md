@@ -1,3 +1,5 @@
+Results in the revised paper come from `revision/` (Geant4 11.3). Earlier outputs use the old CR-39 classification.
+
 # Hybrid PIPS/CR-39/ZnS(Ag) Radon Detector — Geant4 Validation
 
 Geant4 simulation supporting the manuscript *"A Hybrid PIPS/CR-39/ZnS(Ag)
